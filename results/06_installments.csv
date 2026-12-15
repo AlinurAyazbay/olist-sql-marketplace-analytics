@@ -1,0 +1,5 @@
+plan,orders,pct_of_card_orders,avg_order_brl,median_order_brl
+1. single payment,23479,32.1,100.55,71.35
+2. 2-3 installments,22103,30.2,134.93,111.40
+3. 4-6 installments,15745,21.5,181.31,128.02
+4. 7+ installments,11796,16.1,331.64,205.84

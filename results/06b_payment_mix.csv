@@ -1,0 +1,5 @@
+payment_type,orders,pct_of_payment_value
+credit_card,75618,78.5
+boleto,19539,18.0
+voucher,3745,2.2
+debit_card,1515,1.3

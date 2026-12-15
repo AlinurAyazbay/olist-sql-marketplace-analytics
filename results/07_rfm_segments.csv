@@ -1,0 +1,6 @@
+segment,customers,pct_customers,pct_payment_value,avg_recency_days,avg_spend_brl
+Recent one-time buyers,40632,42.8,33.6,122,130.10
+Lapsed big spenders,11152,11.7,28.0,370,394.74
+Lapsed small buyers,35553,37.4,20.0,368,88.66
+New big spenders,5588,5.9,14.2,61,400.00
+Repeat buyers,2064,2.2,4.2,195,321.30
